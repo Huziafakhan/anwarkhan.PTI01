@@ -1,0 +1,588 @@
+ <!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Anwar Khan | MPA, Khyber Pakhtunkhwa</title>
+    <meta name="description" content="Official website of Muhammad Anwar Khan, Member Provincial Assembly (MPA) from PK-13 Upper Dir-III, District President PTI Upper Dir.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.7; color: #333; background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%); transition: all 0.3s; overflow-x: hidden; }
+        .hero { background: linear-gradient(135deg, rgba(40,167,69,0.9) 0%, rgba(26,102,44,0.95) 100%), url('https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Dir_Valley.jpg/1200px-Dir_Valley.jpg') center/cover no-repeat; color: white; padding: 150px 0; position: relative; overflow: hidden; }
+        .hero::after { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="0,0 100,0 100,100" fill="rgba(255,255,255,0.05)"/></svg>') no-repeat; background-size: 100% 100%; opacity: 0.3; z-index: 1; }
+        .hero::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: radial-gradient(circle at center, transparent 0%, rgba(0,0,0,0.3) 100%); }
+        .hero-content { position: relative; z-index: 2; }
+        .profile-img { width: 320px; height: 320px; object-fit: cover; border: 8px solid #fff; border-radius: 50%; box-shadow: 0 20px 60px rgba(0,0,0,0.4), inset 0 0 30px rgba(40,167,69,0.3); transition: all 0.4s ease; animation: float 6s ease-in-out infinite; position: relative; z-index: 10; }
+        .profile-img:hover { transform: scale(1.08) rotate(5deg); box-shadow: 0 25px 70px rgba(0,0,0,0.5), inset 0 0 40px rgba(40,167,69,0.5); }
+        .profile-badge { position: absolute; top: -15px; right: -15px; background: linear-gradient(135deg, #28a745, #218838); color: white; border-radius: 50%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; box-shadow: 0 5px 15px rgba(0,0,0,0.3); z-index: 20; border: 3px solid white; }
+        .profile-container { position: relative; display: inline-block; }
+        .profile-container::before { content: ''; position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px; background: linear-gradient(45deg, #28a745, #218838, #1e7e34, #28a745); border-radius: 50%; z-index: -1; animation: rotate 4s linear infinite; }
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .modern-btn {
+            position: relative;
+            overflow: hidden;
+            border: none;
+            background: linear-gradient(135deg, #28a745, #218838);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            box-shadow: 0 5px 15px rgba(40, 167, 69, 0.4);
+            transition: all 0.3s ease;
+            z-index: 1;
+        }
+        .modern-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: 0.5s;
+            z-index: -1;
+        }
+        .modern-btn:hover::before {
+            left: 100%;
+        }
+        .modern-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(40, 167, 69, 0.6);
+        }
+        .modern-btn:active {
+            transform: translateY(1px);
+        }
+        .section-bg {
+            position: relative;
+            overflow: hidden;
+        }
+        .section-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at top right, rgba(40,167,69,0.05) 0%, transparent 40%),
+                        radial-gradient(circle at bottom left, rgba(40,167,69,0.05) 0%, transparent 40%);
+            z-index: -1;
+        }
+        .gallery-item {
+            transition: all 0.3s ease;
+            cursor: pointer;
+            height: 300px;
+            overflow: hidden;
+        }
+        .gallery-item img {
+            height: 300px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        .gallery-overlay {
+            transition: all 0.3s ease;
+        }
+        .hvr-grow {
+            display: inline-block;
+            vertical-align: middle;
+            transform: perspective(1px) translateZ(0);
+            box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+            transition-duration: 0.3s;
+            transition-property: transform;
+        }
+        .hvr-grow:hover {
+            transform: scale(1.05);
+        }
+        .opacity-100 {
+            opacity: 1 !important;
+        }
+        .section-title { border-bottom: 4px solid #28a745; padding-bottom: 15px; color: #28a745; position: relative; margin-bottom: 40px; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; }
+        .section-title::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 60px; height: 4px; background: #28a745; border-radius: 2px; }
+        .pti-color { color: #28a745; font-weight: 600; }
+        .timeline { position: relative; padding-left: 40px; }
+        .timeline::before { content: ''; position: absolute; width: 4px; background: linear-gradient(to bottom, #28a745, #218838, #1e7e34); top: 0; bottom: 0; left: 10px; border-radius: 2px; }
+        .timeline-item { position: relative; margin-bottom: 40px; opacity: 0; transform: translateX(-30px); transition: all 0.5s ease; }
+        .timeline-item.appear { opacity: 1; transform: translateX(0); }
+        .timeline-item::before { content: ''; position: absolute; width: 20px; height: 20px; background: #fff; border: 4px solid #28a745; border-radius: 50%; left: -44px; top: 5px; box-shadow: 0 0 10px rgba(40,167,69,0.5); }
+        .card { transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); border: none; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); background: rgba(255,255,255,0.9); backdrop-filter: blur(10px); }
+        .card:hover { transform: translateY(-12px) scale(1.02); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+        .card-img-top { transition: all 0.4s ease; }
+        .card:hover .card-img-top { transform: scale(1.1); }
+        footer { background: linear-gradient(135deg, #2c3e50 0%, #1a2530 100%); color: white; padding: 40px 0 20px; }
+        .urdu { font-family: 'Noto Nastaliq Urdu', serif; font-size: 1.35rem; line-height: 2.2; direction: rtl; text-align: right; }
+        .lang-switch { position: fixed; top: 90px; right: 20px; z-index: 1000; background: rgba(255,255,255,0.9); padding: 12px 20px; border-radius: 50px; box-shadow: 0 8px 32px rgba(0,0,0,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.18); transition: all 0.3s ease; }
+        .lang-switch:hover { transform: scale(1.05); box-shadow: 0 12px 40px rgba(0,0,0,0.15); }
+        .social-bar { background: linear-gradient(135deg, #1a2530 0%, #2c3e50 100%); padding: 15px 0; text-align: center; position: relative; overflow: hidden; }
+        .social-bar::before { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent); transition: 0.5s; }
+        .social-bar:hover::before { left: 100%; }
+        .social-bar a { color: white; font-size: 1.8rem; margin: 0 18px; transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); position: relative; display: inline-block; }
+        .social-bar a::before { content: ''; position: absolute; bottom: -5px; left: 0; width: 0; height: 2px; background: #28a745; transition: width 0.4s ease; }
+        .social-bar a:hover::before { width: 100%; }
+        .social-bar a:hover { transform: translateY(-8px) scale(1.2); color: #28a745; text-shadow: 0 0 15px rgba(40,167,69,0.7); }
+        .phone-float, .whatsapp-float {
+            position: fixed; width: 65px; height: 65px; bottom: 40px; border-radius: 50%; text-align: center; font-size: 28px; box-shadow: 0 8px 25px rgba(0,0,0,0.2); z-index: 1000; transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); display: flex; align-items: center; justify-content: center; }
+        .phone-float { left: 40px; background: linear-gradient(135deg, #007bff 0%, #005cbf 100%); color: white; }
+        .whatsapp-float { right: 40px; background: linear-gradient(135deg, #25d366 0%, #1da851 100%); color: white; }
+        .phone-float:hover, .whatsapp-float:hover { transform: translateY(-10px) scale(1.15); box-shadow: 0 15px 35px rgba(0,0,0,0.3); }
+        .floating { animation: floating 3s ease-in-out infinite; }
+        .pulse { animation: pulse 2s infinite; }
+        .glow { animation: glow 2s infinite alternate; }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.6); }
+            70% { box-shadow: 0 0 0 15px rgba(40, 167, 69, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(40, 167, 69, 0); }
+        }
+        @keyframes glow {
+            from { box-shadow: 0 0 5px #28a745; }
+            to { box-shadow: 0 0 20px #28a745, 0 0 30px rgba(40, 167, 69, 0.6); }
+        }
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-on-scroll { opacity: 0; transform: translateY(30px); transition: all 0.7s ease; }
+        .animate-on-scroll.appear { opacity: 1; transform: translateY(0); }
+        .parallax-section { position: relative; }
+        .parallax-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            z-index: -1;
+            opacity: 0.05;
+        }
+        @media (max-width: 768px) {
+            .phone-float { bottom: 100px; left: 20px; }
+            .whatsapp-float { bottom: 30px; right: 20px; }
+            .lang-switch { top: 80px; right: 10px; }
+            .hero { padding: 100px 0; }
+            .profile-img { width: 200px; height: 200px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Language Switcher -->
+    <div class="lang-switch rounded-pill shadow">
+        <div class="form-check form-switch">
+            <input class="form-check-input" type="checkbox" id="langToggle">
+            <label class="form-check-label fw-bold" for="langToggle">
+                <span class="en-text">🇬🇧 EN</span>
+                <span class="ur-text d-none">اردو 🇵🇰</span>
+            </label>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow glow" data-aos="fade-down">
+        <div class="container">
+            <a class="navbar-brand fw-bold en-text" href="#">Muhammad Anwar Khan</a>
+            <a class="navbar-brand fw-bold ur-text d-none" href="#">محمد انور خان</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link en-text" href="#home">Home</a><a class="nav-link ur-text d-none" href="#home">ہوم</a></li>
+                    <li class="nav-item"><a class="nav-link en-text" href="#about">About</a><a class="nav-link ur-text d-none" href="#about">تعارف</a></li>
+                    <li class="nav-item"><a class="nav-link en-text" href="#career">Career</a><a class="nav-link ur-text d-none" href="#career">کیریئر</a></li>
+                    <li class="nav-item"><a class="nav-link en-text" href="#committees">Committees</a><a class="nav-link ur-text d-none" href="#committees">کمیٹیز</a></li>
+                    <li class="nav-item"><a class="nav-link en-text" href="#gallery">Gallery</a><a class="nav-link ur-text d-none" href="#gallery">گیلری</a></li>
+                    <li class="nav-item"><a class="nav-link en-text" href="#videos">Videos</a><a class="nav-link ur-text d-none" href="#videos">ویڈیوز</a></li>
+                    <li class="nav-item"><a class="nav-link en-text" href="#contact">Contact</a><a class="nav-link ur-text d-none" href="#contact">رابطہ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <!-- Hero Section -->
+    <header id="home" class="hero text-center parallax-section section-bg" data-aos="fade-down">
+        <div class="container">
+            <div class="profile-container position-relative d-inline-block">
+                <img src="assets/mpsebpic3.jpg" alt="Muhammad Anwar Khan" class="rounded-circle profile-img mb-4 pulse">
+            </div>
+            <h1 class="display-3 fw-bold en-text">Muhammad Anwar Khan</h1>
+            <h1 class="display-3 fw-bold ur-text d-none urdu">محمد انور خان</h1>
+            <p class="lead fs-4 en-text">Member of the Provincial Assembly (MPA)<br>Constituency PK-13 Upper Dir-III<br>
+            <span class="pti-color fw-bold">District President, Pakistan Tehreek-e-Insaf (PTI) Upper Dir</span></p>
+            <p class="lead fs-4 ur-text d-none urdu">
+                رکن صوبائی اسمبلی (ایم پی اے)<br>حلقہ PK-13 اپر دیر-III<br>
+                <span class="pti-color fw-bold">ضلعی صدر، پاکستان تحریک انصاف (پی ٹی آئی) اپر دیر</span>
+            </p>
+            <a href="https://www.facebook.com/mohdanwarpti/" target="_blank" class="modern-btn btn-lg mt-3"><i class="fab fa-facebook"></i> Follow on Facebook</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-white parallax-section section-bg" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 en-text">About Me</h2>
+            <h2 class="section-title text-center mb-5 ur-text d-none urdu">میرا تعارف</h2>
+            <div class="row align-items-center">
+                <div class="col-md-5 text-center" data-aos="zoom-in">
+                    <img src="assets/mpa 6.jpg" alt="Profile" class="img-fluid rounded shadow-lg mb-3 animate-on-scroll floating">
+                    <img src="assets/mpasebpic 1.jpg" alt="Profile" class="img-fluid rounded shadow-lg mb-3 animate-on-scroll floating" data-aos-delay="200">
+                    <img src="assets/mpasebpic4.jpg" alt="Profile of Muhammad Anwar Khan" class="img-fluid rounded shadow-lg animate-on-scroll floating" data-aos-delay="400">
+                </div>
+                <div class="col-md-7" data-aos="fade-left">
+                    <div class="en-text">
+                        <p class="lead">Muhammad Anwar Khan is a dedicated Pakistani politician from Upper Dir District, Khyber Pakhtunkhwa. Elected as MPA in February 2024 from PK-13 Upper Dir-III. Born on January 1, 1964.</p>
+                        <p>Affiliated with <strong class="pti-color">Pakistan Tehreek-e-Insaf (PTI)</strong> since 2021, serving as District President in Upper Dir.</p>
+                        <h5><i class="fas fa-graduation-cap"></i> Education</h5>
+                        <p>Bachelor of Arts (B.A.) and LL.B. (Bachelor of Laws), obtained in 1990.</p>
+                        <h5><i class="fas fa-briefcase"></i> Professional Background</h5>
+                        <p>Practicing lawyer and businessman.</p>
+                        <h5><i class="fas fa-home"></i> Personal Life</h5>
+                        <p>Born in Upper Dir. Father to two sons: Danyal Anwar and Zaid Anwar. Political journey started in student politics (1982) with PSF.</p>
+                    </div>
+                    <div class="ur-text d-none urdu">
+                        <p class="lead">محمد انور خان خیبر پختونخوا کے ضلع اپر دیر سے تعلق رکھنے والے ایک مخلص پاکستانی سیاستدان ہیں۔ فروری 2024 میں حلقہ PK-13 اپر دیر-III سے رکن صوبائی اسمبلی منتخب ہوئے۔ 1 جنوری 1964 کو پیدا ہوئے۔</p>
+                        <p>2021 سے <strong class="pti-color">پاکستان تحریک انصاف (پی ٹی آئی)</strong> سے وابستہ ہیں اور اپر دیر میں ضلعی صدر کے عہدے پر فائز ہیں۔</p>
+                        <h5><i class="fas fa-graduation-cap"></i> تعلیم</h5>
+                        <p>بیچلر آف آرٹس (بی اے) اور ایل ایل بی (قانون کی ڈگری)، 1990 میں حاصل کی۔</p>
+                        <h5><i class="fas fa-briefcase"></i> پیشہ ورانہ پس منظر</h5>
+                        <p>پریکٹسنگ وکیل اور کاروبار دان۔</p>
+                        <h5><i class="fas fa-home"></i> ذاتی زندگی</h5>
+                        <p>اپر دیر میں پیدا ہوئے۔ دو بیٹوں دانيال انور اور زید انور کے والد ہیں۔ سیاسی سفر 1982 میں پیپلز سٹوڈنٹس فیڈریشن (PSF) سے طلبہ سیاست کے ساتھ شروع ہوا۔</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Political Career Timeline -->
+    <section id="career" class="py-5 bg-light parallax-section section-bg" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 en-text">Political Career Timeline</h2>
+            <h2 class="section-title text-center mb-5 ur-text d-none urdu">سیاسی کیریئر ٹائم لائن</h2>
+            <div class="timeline">
+                <div class="timeline-item en-text" data-aos="fade-right"><h5>1982–1989</h5><p>Student politics: Joined PSF, President at Islamia College Peshawar, founded Dir Student Union.</p></div>
+                <div class="timeline-item ur-text d-none urdu" dir="rtl"><h5>1982–1989</h5><p>طلبہ سیاست: پی ایس ایف میں شمولیت، اسلامیہ کالج پشاور میں صدر، دیر سٹوڈنٹ یونین کے بانی۔</p></div>
+                <div class="timeline-item en-text" data-aos="fade-left"><h5>2002</h5><p>Contested National Assembly elections (PPP).</p></div>
+                <div class="timeline-item ur-text d-none urdu" dir="rtl"><h5>2002</h5><p>قومی اسمبلی انتخابات میں حصہ لیا (پی پی پی)۔</p></div>
+                <div class="timeline-item en-text" data-aos="fade-right"><h5>2008</h5><p>Elected MPA in bye-elections (PK-91, PPP). Served as District President of PPP Upper Dir.</p></div>
+                <div class="timeline-item ur-text d-none urdu" dir="rtl"><h5>2008</h5><p>ضمنی انتخابات میں ایم پی اے منتخب ہوئے (PK-91، پی پی پی)۔ ضلعی صدر پی پی پی اپر دیر کے طور پر خدمات انجام دیں۔</p></div>
+                <div class="timeline-item en-text" data-aos="fade-left"><h5>2021</h5><p>Joined PTI, appointed District President Upper Dir.</p></div>
+                <div class="timeline-item ur-text d-none urdu" dir="rtl"><h5>2021</h5><p>پی ٹی آئی میں شمولیت، اپر دیر ضلعی صدر مقرر ہوئے۔</p></div>
+                <div class="timeline-item en-text" data-aos="fade-right"><h5>2024</h5><p>Won as independent (PTI-backed) with 32,043 votes. Assumed office 29 Feb 2024.</p></div>
+                <div class="timeline-item ur-text d-none urdu" dir="rtl"><h5>2024</h5><p>آزاد امیدوار (پی ٹی آئی حمایت یافتہ) کے طور پر 32,043 ووٹوں سے کامیابی۔ 29 فروری 2024 کو عہدہ سنبھالا۔</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Committees -->
+    <section id="committees" class="py-5 bg-white parallax-section section-bg" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 en-text">Committee Roles</h2>
+            <h2 class="section-title text-center mb-5 ur-text d-none urdu">کمیٹی کے کردار</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4" data-aos="flip-left">
+                    <div class="card h-100 shadow">
+                        <div class="card-body">
+                            <h5 class="card-title pti-color"><i class="fas fa-chair"></i> Chairman</h5>
+                            <p>Standing Committee No. 08 on Higher Education, Archives and Libraries Department</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4" data-aos="flip-right">
+                    <div class="card h-100 shadow">
+                        <div class="card-body">
+                            <h5 class="card-title pti-color"><i class="fas fa-users"></i> Member</h5>
+                            <p>Public Accounts Committee<br>قانون کے اصلاحات اور غیر خود مختار قانون سازی پر کنٹرول کمیٹی<br>ہاؤسنگ ڈیپارٹمنٹ کمیٹی</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="py-5 bg-white parallax-section section-bg" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 en-text">Gallery</h2>
+            <h2 class="section-title text-center mb-5 ur-text d-none urdu">گیلری</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="gallery-item position-relative overflow-hidden rounded shadow-lg hvr-grow">
+                        <img src="assets/mpa 6.jpg" class="img-fluid w-100 gallery-image" alt="Gallery Image 1" data-bs-toggle="modal" data-bs-target="#imageModal" data-src="assets/mpa 6.jpg">
+                        <div class="gallery-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-success bg-opacity-75 text-white opacity-0 hover-effect">
+                            <i class="fas fa-search-plus fs-1"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="gallery-item position-relative overflow-hidden rounded shadow-lg hvr-grow">
+                        <img src="assets/mpasebpic 1.jpg" class="img-fluid w-100 gallery-image" alt="Gallery Image 2" data-bs-toggle="modal" data-bs-target="#imageModal" data-src="assets/mpasebpic 1.jpg">
+                        <div class="gallery-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-success bg-opacity-75 text-white opacity-0 hover-effect">
+                            <i class="fas fa-search-plus fs-1"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="gallery-item position-relative overflow-hidden rounded shadow-lg hvr-grow">
+                        <img src="assets/mpasebpic4.jpg" class="img-fluid w-100 gallery-image" alt="Gallery Image 3" data-bs-toggle="modal" data-bs-target="#imageModal" data-src="assets/mpasebpic4.jpg">
+                        <div class="gallery-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-success bg-opacity-75 text-white opacity-0 hover-effect">
+                            <i class="fas fa-search-plus fs-1"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="gallery-item position-relative overflow-hidden rounded shadow-lg hvr-grow">
+                        <img src="assets/mpa7.jpg" class="img-fluid w-100 gallery-image" alt="Gallery Image 4" data-bs-toggle="modal" data-bs-target="#imageModal" data-src="assets/mpa7.jpg">
+                        <div class="gallery-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-success bg-opacity-75 text-white opacity-0 hover-effect">
+                            <i class="fas fa-search-plus fs-1"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Modal for enlarged images -->
+            <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-xl">
+                    <div class="modal-content bg-transparent border-0">
+                        <div class="modal-body text-center p-0">
+                            <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+                            <img src="" class="img-fluid rounded" id="modalImage" alt="Enlarged view">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Speeches -->
+    <section id="videos" class="py-5 bg-white parallax-section section-bg" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 en-text">Video Speeches</h2>
+            <h2 class="section-title text-center mb-5 ur-text d-none urdu">ویڈیو تقریریں</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card shadow">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/MEtyVJcO1Uo?rel=0&amp;showinfo=0" title="KP Assembly Speech" frameborder="0" allowfullscreen loading="lazy"></iframe>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title en-text">Speech in KP Assembly (Sep 2024)</h5>
+                            <h5 class="card-title ur-text d-none urdu">خیبر پختونخوا اسمبلی میں تقریر</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card shadow">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fmohdanwarpti%2Fvideos%2F28969342002656740%2F&show_text=0&width=560" frameborder="0" allowfullscreen="true" loading="lazy"></iframe>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title en-text">Dir Motorway Project Address</h5>
+                            <h5 class="card-title ur-text d-none urdu">دیر موٹر وے پراجیکٹ پر خطاب</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="https://www.facebook.com/mohdanwarpti/videos" target="_blank" class="modern-btn">More Videos on Facebook</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Updates - Facebook Feed -->
+    <section id="updates" class="py-5 bg-light parallax-section section-bg" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 en-text">Latest Updates</h2>
+            <h2 class="section-title text-center mb-5 ur-text d-none urdu">تازہ ترین اپ ڈیٹس</h2>
+            <div class="text-center">
+                <div class="fb-page" data-href="https://www.facebook.com/mohdanwarpti/" data-tabs="timeline" data-width="" data-height="700" data-small-header="false" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true">
+                    <blockquote cite="https://www.facebook.com/mohdanwarpti/" class="fb-xfbml-parse-ignore"><a href="https://www.facebook.com/mohdanwarpti/">Muhammad Anwar Khan</a></blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5 bg-white parallax-section section-bg" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 en-text">Contact & Social Media</h2>
+            <h2 class="section-title text-center mb-5 ur-text d-none urdu">رابطہ اور سوشل میڈیا</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card shadow p-4">
+                        <p><strong><i class="fas fa-home"></i> Residence:</strong> Insaf House, Panakot, Upper Dir, KPK, Pakistan</p>
+                        <p><strong><i class="fas fa-phone"></i> Phone:</strong> <a href="tel:+923225779696">0322-5779696</a></p>
+                        <p><strong><i class="fas fa-envelope"></i> Email:</strong> anwarkhanmpa4@gmail.com</p>
+                        <p><strong><i class="fab fa-facebook"></i> Facebook:</strong> <a href="https://www.facebook.com/mohdanwarpti/" target="_blank">Official Page</a></p>
+                        <div class="mt-4">
+                            <a href="tel:+923225779696" class="modern-btn btn-lg mb-2"><i class="fas fa-phone"></i> Call Now</a>
+                            <a href="https://wa.me/923225779696?text=Assalam%20o%20Alaikum" target="_blank" class="modern-btn btn-lg"><i class="fab fa-whatsapp"></i> WhatsApp Chat</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center">
+                    <img src="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=616649603990394" alt="Insaf House" class="img-fluid rounded shadow-lg">
+                    <p class="mt-3"><em>Insaf House, Panakot, Upper Dir</em></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 text-center">
+        <div class="container">
+            <p class="en-text">&copy; 2025 Muhammad Anwar Khan. All rights reserved.</p>
+            <p class="ur-text d-none urdu">&copy; 2025 محمد انور خان۔ جملہ حقوق محفوظ ہیں۔</p>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <a href="tel:+923225779696" class="phone-float" title="Call Now"><i class="fas fa-phone"></i></a>
+    <a href="https://wa.me/923225779696?text=Assalam%20o%20Alaikum" class="whatsapp-float" target="_blank" title="WhatsApp Chat"><i class="fab fa-whatsapp"></i></a>
+
+    <!-- Facebook SDK -->
+    <div id="fb-root"></div>
+    <script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_GB/sdk.js#xfbml=1&version=v20.0"></script>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({ 
+            duration: 1000,
+            easing: 'ease',
+            once: true,
+            offset: -50
+        });
+        
+        // Language Toggle
+        const toggle = document.getElementById('langToggle');
+        const enTexts = document.querySelectorAll('.en-text');
+        const urTexts = document.querySelectorAll('.ur-text');
+        const html = document.documentElement;
+        
+        toggle.addEventListener('change', () => {
+            if (toggle.checked) {
+                enTexts.forEach(el => el.classList.add('d-none'));
+                urTexts.forEach(el => el.classList.remove('d-none'));
+                html.setAttribute('dir', 'rtl');
+                html.setAttribute('lang', 'ur');
+            } else {
+                enTexts.forEach(el => el.classList.remove('d-none'));
+                urTexts.forEach(el => el.classList.add('d-none'));
+                html.setAttribute('dir', 'ltr');
+                html.setAttribute('lang', 'en');
+            }
+        });
+        
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Timeline Animation on Scroll
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px 0px -50px 0px',
+            threshold: 0.1
+        };
+        
+        const timelineObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('appear');
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('.timeline-item').forEach(item => {
+            timelineObserver.observe(item);
+        });
+        
+        // Card Hover Effects
+        document.querySelectorAll('.card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-12px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+        
+        // Parallax Effect
+        window.addEventListener('scroll', function() {
+            const scrolled = window.pageYOffset;
+            const parallaxElements = document.querySelectorAll('.parallax-section');
+            
+            parallaxElements.forEach(element => {
+                const speed = element.dataset.speed || 0.5;
+                element.style.backgroundPositionY = -(scrolled * speed) + 'px';
+            });
+        });
+        
+        // Floating Elements
+        const floatingElements = document.querySelectorAll('.floating');
+        floatingElements.forEach((el, index) => {
+            const delay = index * 0.2;
+            el.style.animationDelay = delay + 's';
+        });
+        
+        // Gallery Modal Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const galleryImages = document.querySelectorAll('.gallery-image');
+            const modalImage = document.getElementById('modalImage');
+            const imageModal = document.getElementById('imageModal');
+            
+            galleryImages.forEach(img => {
+                img.addEventListener('click', function() {
+                    const imgSrc = this.getAttribute('data-src');
+                    modalImage.src = imgSrc;
+                });
+            });
+            
+            // Add hover effects to gallery items
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            galleryItems.forEach(item => {
+                item.addEventListener('mouseenter', function() {
+                    this.querySelector('.gallery-overlay').classList.remove('opacity-0');
+                    this.querySelector('.gallery-overlay').classList.add('opacity-100');
+                    this.style.transform = 'scale(1.05)';
+                });
+                
+                item.addEventListener('mouseleave', function() {
+                    this.querySelector('.gallery-overlay').classList.add('opacity-0');
+                    this.querySelector('.gallery-overlay').classList.remove('opacity-100');
+                    this.style.transform = 'scale(1)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
