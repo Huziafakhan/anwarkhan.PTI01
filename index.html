@@ -15,7 +15,7 @@
         .hero::after { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="0,0 100,0 100,100" fill="rgba(255,255,255,0.05)"/></svg>') no-repeat; background-size: 100% 100%; opacity: 0.3; z-index: 1; }
         .hero::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: radial-gradient(circle at center, transparent 0%, rgba(0,0,0,0.3) 100%); }
         .hero-content { position: relative; z-index: 2; }
-        .profile-img { width: 320px; height: 320px; object-fit: cover; border: 8px solid #fff; border-radius: 50%; box-shadow: 0 20px 60px rgba(0,0,0,0.4), inset 0 0 30px rgba(40,167,69,0.3); transition: all 0.4s ease; animation: float 6s ease-in-out infinite; position: relative; z-index: 10; }
+        .profile-img { width: 320px; height: 320px; object-fit: cover; border: 8px solid #fff; border-radius: 50%; box-shadow: 0 20px 60px rgba(0,0,0,0.4), inset 0 0 30px rgba(40,167,69,0.3); transition: all 0.4s ease; position: relative; z-index: 10; }
         .profile-img:hover { transform: scale(1.08) rotate(5deg); box-shadow: 0 25px 70px rgba(0,0,0,0.5), inset 0 0 40px rgba(40,167,69,0.5); }
         .profile-badge { position: absolute; top: -15px; right: -15px; background: linear-gradient(135deg, #28a745, #218838); color: white; border-radius: 50%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; box-shadow: 0 5px 15px rgba(0,0,0,0.3); z-index: 20; border: 3px solid white; }
         .profile-container { position: relative; display: inline-block; }
@@ -137,11 +137,7 @@
         .floating { animation: floating 3s ease-in-out infinite; }
         .pulse { animation: pulse 2s infinite; }
         .glow { animation: glow 2s infinite alternate; }
-        @keyframes float {
-            0% { transform: translateY(0px); }
-            50% { transform: translateY(-15px); }
-            100% { transform: translateY(0px); }
-        }
+
         @keyframes pulse {
             0% { box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.6); }
             70% { box-shadow: 0 0 0 15px rgba(40, 167, 69, 0); }
@@ -223,7 +219,7 @@
     <header id="home" class="hero text-center parallax-section section-bg" data-aos="fade-down">
         <div class="container">
             <div class="profile-container position-relative d-inline-block">
-                <img src="assets/mpsebpic3.jpg" alt="Muhammad Anwar Khan" class="rounded-circle profile-img mb-4 pulse">
+                <img src="assets/mpsebpic3.jpg" alt="Muhammad Anwar Khan" class="rounded-circle profile-img mb-4">
             </div>
             <h1 class="display-3 fw-bold en-text">Muhammad Anwar Khan</h1>
             <h1 class="display-3 fw-bold ur-text d-none urdu">محمد انور خان</h1>
